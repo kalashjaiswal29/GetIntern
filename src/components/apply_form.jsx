@@ -94,10 +94,10 @@ const ApplyForm = () => {
   const batchDates = [
     
     
-    "04 December 2026",
     "11 December 2026",
     "18 December 2026",
     "25 December 2026",
+    "01 January 2027",
   ];
   useEffect(() => {
     const handleClickOutside = (event) => {

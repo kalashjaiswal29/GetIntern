@@ -17,7 +17,7 @@ const ApplyForm = () => {
   const durationOptions = [
     { durationOptions: "2 weeks", price: "₹79", oldPrice: "158" },
     { durationOptions: "4 weeks (1 month)", price: "₹129", oldPrice: "258" },
-    { durationOptions: "8 weeks (2 months)", price: "₹179", oldPrice: "358" },
+    { durationOptions: "8 weeks (2 months)", price: "₹189", oldPrice: "358" },
     { durationOptions: "12 weeks (3 months)", price: "₹229", oldPrice: "468" },
     { durationOptions: "16 weeks (4 months)", price: "₹279", oldPrice: "558" },
     { durationOptions: "20 weeks (5 months)", price: "₹329", oldPrice: "658" },
